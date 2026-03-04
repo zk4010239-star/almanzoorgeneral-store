@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Manzoor General Store | Kala</title>
+    <meta name="description"
+        content="Al Manzoor General Store in Kala. Shop for 15+ daily essentials. All over Pakistan delivery. Easypaisa and Jazzcash accepted.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-store"></i> Al Manzoor <span>General Store</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="cart-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+            <i class="fa-solid fa-cart-shopping"></i> <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content animate">
+            <h1>Welcome to <span class="highlight">Al Manzoor</span></h1>
+            <p class="subtitle">Your Trusted General Store in Kala</p>
+            <p class="description">Shop the finest groceries, everyday essentials, and more. Authentic products
+                delivered directly to your doorstep with speed and care.</p>
+            <div class="hero-badges">
+                <span class="badge"><i class="fa-solid fa-truck"></i> Delivery All Over Pakistan</span>
+                <span class="badge"><i class="fa-solid fa-wallet"></i> JazzCash & Easypaisa</span>
+            </div>
+            <a href="#products" class="btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="hero-image animate">
+            <img src="hero-banner.png" id="hero-img-node" alt="Store Hero">
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="section-title">
+            <h2>Our Featured Products</h2>
+            <p>Browse our selection of 45 premium daily essentials</p>
+        </div>
+        <div class="products-grid" id="products-container">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <div class="section-title">
+            <h2>Customer Feedback</h2>
+            <p>See what our amazing customers have to say!</p>
+        </div>
+        <div class="reviews-container">
+            <!-- Message style bubbles -->
+            <div class="message-bubble left">
+                <div class="message-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="message-content">
+                    <div class="message-header">
+                        <h4>Ali Raza</h4>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                    </div>
+                    <p>Excellent quality products! Fast delivery to Lahore from Kala. Very reliable and professional
+                        store.</p>
+                    <span class="time">10:42 AM</span>
+                </div>
+            </div>
+            <div class="message-bubble right">
+                <div class="message-content">
+                    <div class="message-header">
+                        <h4>Manzoor Support</h4>
+                    </div>
+                    <p>Thank you, Ali! We're glad you liked our service. ❤️ Keep shopping with us.</p>
+                    <span class="time">10:45 AM</span>
+                </div>
+                <div class="message-avatar store-avatar"><i class="fa-solid fa-store"></i></div>
+            </div>
+
+            <div class="message-bubble left">
+                <div class="message-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="message-content">
+                    <div class="message-header">
+                        <h4>Fatima B.</h4>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                    </div>
+                    <p>Easypaisa payment was so convenient. Haji Manzoor Hussain & Sons are very trustworthy and their
+                        grocery is fresh!</p>
+                    <span class="time">Yesterday</span>
+                </div>
+            </div>
+
+            <div class="message-bubble left">
+                <div class="message-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="message-content">
+                    <div class="message-header">
+                        <h4>Bilal Ahmed</h4>
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                    </div>
+                    <p>Best store in Kala! The UI of this new website is outstanding, and buying daily essentials has
+                        never been easier.</p>
+                    <span class="time">Yesterday</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Al Manzoor General Store</h3>
+                <p>Quality you can trust, straight from Kala to your home.</p>
+                <p><strong>Owner:</strong> Haji Manzoor Hussain & Sons</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> 0333-3599696</p>
+                <p><i class="fa-solid fa-phone"></i> 0344-7869876</p>
+                <p><i class="fa-solid fa-location-dot"></i> City: Kala, Pakistan</p>
+            </div>
+            <div class="footer-col">
+                <h3>Payment & Delivery</h3>
+                <p><i class="fa-solid fa-truck"></i> Delivery Nationwide in Pakistan</p>
+                <div class="payment-methods">
+                    <span class="pay-badge jazzcash">JazzCash</span>
+                    <span class="pay-badge easypaisa">Easypaisa</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Al Manzoor General Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
